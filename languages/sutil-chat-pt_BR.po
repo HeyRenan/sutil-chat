@@ -1,0 +1,401 @@
+# Copyright (C) 2026 Renan Cordeiro
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Sutil Chat 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/sutil-chat\n"
+"Last-Translator: Renan Cordeiro\n"
+"Language-Team: Portuguese (Brazil)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-09T12:44:47+00:00\n"
+"PO-Revision-Date: 2026-12-09 09:45-0300\n"
+"Language: pt_BR\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: sutil-chat\n"
+
+#. Plugin Name of the plugin
+#: sutil-chat.php
+#: includes/AdminPage.php:47
+#: includes/AdminPage.php:48
+#: includes/AdminPage.php:169
+msgid "Sutil Chat"
+msgstr "Sutil Chat"
+
+#. Plugin URI of the plugin
+#: sutil-chat.php
+msgid "https://github.com/HeyRenan/sutil-chat"
+msgstr "https://github.com/HeyRenan/sutil-chat"
+
+#. Description of the plugin
+#: sutil-chat.php
+msgid "Lightweight, zero-dependency floating WhatsApp button with live preview, smart page rules, WCAG auto-contrast, and GA4/GTM click tracking."
+msgstr "Botão flutuante do WhatsApp leve e sem dependências, com prévia ao vivo, regras inteligentes de página, contraste automático WCAG e rastreamento de cliques GA4/GTM."
+
+#. Author of the plugin
+#: sutil-chat.php
+msgid "Renan Cordeiro"
+msgstr "Renan Cordeiro"
+
+#. Author URI of the plugin
+#: sutil-chat.php
+msgid "https://github.com/HeyRenan"
+msgstr "https://github.com/HeyRenan"
+
+#: includes/AdminPage.php:36
+msgid "Settings"
+msgstr "Configurações"
+
+#: includes/AdminPage.php:71
+msgid "Permission denied."
+msgstr "Permissão negada."
+
+#: includes/AdminPage.php:114
+msgid "WhatsApp Green"
+msgstr "Verde WhatsApp"
+
+#: includes/AdminPage.php:121
+msgid "Support Pill"
+msgstr "Pílula de Atendimento"
+
+#: includes/AdminPage.php:126
+#: includes/AdminPage.php:597
+#: includes/ButtonRenderer.php:146
+msgid "Chat with us"
+msgstr "Fale conosco"
+
+#: includes/AdminPage.php:129
+msgid "Midnight Dark"
+msgstr "Meia-noite Escuro"
+
+#: includes/AdminPage.php:136
+msgid "Minimal Clean"
+msgstr "Minimalista Claro"
+
+#: includes/AdminPage.php:141
+msgid "Help?"
+msgstr "Precisa de ajuda?"
+
+#: includes/AdminPage.php:159
+msgid "Icon only"
+msgstr "Só ícone"
+
+#: includes/AdminPage.php:160
+msgid "Pill with text"
+msgstr "Pílula com texto"
+
+#: includes/AdminPage.php:170
+msgid "Configure your floating WhatsApp button, targeting rules, and click tracking in real time."
+msgstr "Configure o botão flutuante do WhatsApp, regras de exibição e rastreamento de cliques em tempo real."
+
+#: includes/AdminPage.php:186
+msgid "Test WhatsApp link"
+msgstr "Testar link do WhatsApp"
+
+#: includes/AdminPage.php:192
+msgid "Settings restored to defaults."
+msgstr "Configurações restauradas para o padrão."
+
+#: includes/AdminPage.php:210
+msgid "Save changes"
+msgstr "Salvar alterações"
+
+#: includes/AdminPage.php:215
+msgid "Restore all Sutil Chat settings to defaults?"
+msgstr "Restaurar todas as configurações do Sutil Chat para o padrão?"
+
+#: includes/AdminPage.php:217
+msgid "Reset to defaults"
+msgstr "Restaurar padrão"
+
+#: includes/AdminPage.php:239
+msgid "Quick Presets"
+msgstr "Predefinições rápidas"
+
+#: includes/AdminPage.php:259
+msgid "WhatsApp & Message"
+msgstr "WhatsApp e Mensagem"
+
+#: includes/AdminPage.php:262
+msgid "Enable floating button on site"
+msgstr "Ativar botão flutuante no site"
+
+#: includes/AdminPage.php:266
+msgid "WhatsApp number (with country code)"
+msgstr "Número do WhatsApp (com DDI)"
+
+#: includes/AdminPage.php:273
+msgid "e.g. 5511999999999"
+msgstr "ex.: 5511999999999"
+
+#: includes/AdminPage.php:277
+msgid "Digits only with country and area code (E.164), no + or spaces."
+msgstr "Somente dígitos com DDI e DDD (E.164), sem + ou espaços."
+
+#: includes/AdminPage.php:278
+msgid "Short number: make sure to include the country code (e.g. 55 for Brazil)."
+msgstr "Número curto: lembre de incluir o DDI do país (ex.: 55 para Brasil)."
+
+#: includes/AdminPage.php:282
+msgid "Pre-filled message (optional)"
+msgstr "Mensagem pré-preenchida (opcional)"
+
+#: includes/AdminPage.php:289
+msgid "e.g. Hi! I saw {page_title} ({page_url}) and have a question."
+msgstr "ex.: Olá! Vi a página {page_title} ({page_url}) e gostaria de tirar uma dúvida."
+
+#: includes/AdminPage.php:292
+msgid "Insert variable:"
+msgstr "Inserir variável:"
+
+#: includes/AdminPage.php:299
+msgid "Open WhatsApp in a new tab"
+msgstr "Abrir WhatsApp em nova aba"
+
+#: includes/AdminPage.php:312
+msgid "Round"
+msgstr "Redondo"
+
+#: includes/AdminPage.php:313
+msgid "Rounded"
+msgstr "Arredondado"
+
+#: includes/AdminPage.php:314
+msgid "Square"
+msgstr "Quadrado"
+
+#: includes/AdminPage.php:318
+msgid "Bottom right"
+msgstr "Inferior direito"
+
+#: includes/AdminPage.php:319
+msgid "Bottom left"
+msgstr "Inferior esquerdo"
+
+#: includes/AdminPage.php:323
+msgid "None"
+msgstr "Nenhuma"
+
+#: includes/AdminPage.php:324
+msgid "Pulse"
+msgstr "Pulso"
+
+#: includes/AdminPage.php:325
+msgid "Float"
+msgstr "Flutuar"
+
+#: includes/AdminPage.php:329
+msgid "Appearance"
+msgstr "Aparência"
+
+#: includes/AdminPage.php:332
+msgid "Button style"
+msgstr "Estilo do botão"
+
+#: includes/AdminPage.php:350
+msgid "Pill label text"
+msgstr "Texto da pílula"
+
+#: includes/AdminPage.php:357
+msgid "e.g. Chat with us"
+msgstr "ex.: Fale conosco"
+
+#: includes/AdminPage.php:363
+msgid "Floating tooltip (optional)"
+msgstr "Tooltip flutuante (opcional)"
+
+#: includes/AdminPage.php:370
+msgid "e.g. Need help? Talk to us!"
+msgstr "ex.: Precisa de ajuda? Fale conosco!"
+
+#: includes/AdminPage.php:376
+msgid "Keep tooltip always visible"
+msgstr "Manter tooltip sempre visível"
+
+#: includes/AdminPage.php:381
+msgid "Button color"
+msgstr "Cor do botão"
+
+#: includes/AdminPage.php:386
+msgid "Button color picker"
+msgstr "Seletor de cor do botão"
+
+#: includes/AdminPage.php:394
+msgid "Button color hex value"
+msgstr "Valor hexadecimal da cor do botão"
+
+#: includes/AdminPage.php:399
+msgid "Icon and text contrast is calculated automatically (WCAG)."
+msgstr "O contraste do ícone e do texto é calculado automaticamente (WCAG)."
+
+#: includes/AdminPage.php:404
+msgid "Shape"
+msgstr "Formato"
+
+#: includes/AdminPage.php:405
+msgid "Position"
+msgstr "Posição"
+
+#: includes/AdminPage.php:406
+msgid "Attention animation"
+msgstr "Animação de destaque"
+
+#: includes/AdminPage.php:408
+msgid "Button size"
+msgstr "Tamanho do botão"
+
+#: includes/AdminPage.php:413
+msgid "Horizontal margin"
+msgstr "Margem horizontal"
+
+#: includes/AdminPage.php:414
+msgid "Bottom margin"
+msgstr "Margem inferior"
+
+#: includes/AdminPage.php:419
+msgid "Stack order (z-index)"
+msgstr "Ordem de camada (z-index)"
+
+#: includes/AdminPage.php:441
+msgid "All pages"
+msgstr "Todas as páginas"
+
+#: includes/AdminPage.php:443
+msgid "Exclude IDs"
+msgstr "Excluir IDs"
+
+#: includes/AdminPage.php:444
+msgid "Only specific IDs"
+msgstr "Somente IDs específicos"
+
+#: includes/AdminPage.php:448
+msgid "Display Rules"
+msgstr "Regras de Exibição"
+
+#: includes/AdminPage.php:452
+msgid "Show on desktop"
+msgstr "Exibir no desktop"
+
+#: includes/AdminPage.php:453
+msgid "Show on mobile"
+msgstr "Exibir no mobile"
+
+#: includes/AdminPage.php:454
+msgid "Hide for logged-in users"
+msgstr "Ocultar para usuários logados"
+
+#: includes/AdminPage.php:458
+msgid "Entrance delay"
+msgstr "Atraso de entrada"
+
+#: includes/AdminPage.php:460
+msgid "Page targeting"
+msgstr "Segmentação de páginas"
+
+#: includes/AdminPage.php:463
+msgid "Post or Page IDs"
+msgstr "IDs de posts ou páginas"
+
+#: includes/AdminPage.php:470
+msgid "e.g. 12, 48, 105"
+msgstr "ex.: 12, 48, 105"
+
+#: includes/AdminPage.php:472
+msgid "Comma-separated IDs used when Exclude or Only specific IDs is selected."
+msgstr "IDs separados por vírgula usados ao escolher Excluir ou Somente IDs específicos."
+
+#: includes/AdminPage.php:477
+msgid "Hide on post types"
+msgstr "Ocultar nos tipos de conteúdo"
+
+#: includes/AdminPage.php:504
+msgid "Analytics & Accessibility"
+msgstr "Analytics e Acessibilidade"
+
+#: includes/AdminPage.php:507
+msgid "Send click events to GTM (dataLayer) and GA4 (gtag)"
+msgstr "Enviar eventos de clique para GTM (dataLayer) e GA4 (gtag)"
+
+#: includes/AdminPage.php:511
+msgid "Event name"
+msgstr "Nome do evento"
+
+#: includes/AdminPage.php:521
+msgid "Letters, numbers, and underscores only (GA4 format, e.g. whatsapp_click)."
+msgstr "Somente letras, números e sublinhados (formato GA4, ex.: whatsapp_click)."
+
+#: includes/AdminPage.php:525
+msgid "Accessible label (aria-label, optional)"
+msgstr "Rótulo acessível (aria-label, opcional)"
+
+#: includes/AdminPage.php:532
+msgid "e.g. Chat on WhatsApp"
+msgstr "ex.: Conversar no WhatsApp"
+
+#: includes/AdminPage.php:547
+msgid "Settings exported to JSON."
+msgstr "Configurações exportadas para JSON."
+
+#: includes/AdminPage.php:548
+msgid "Settings loaded into preview. Click \"Save changes\" to apply."
+msgstr "Configurações carregadas na prévia. Clique em \"Salvar alterações\" para aplicar."
+
+#: includes/AdminPage.php:549
+msgid "Invalid Sutil Chat JSON file."
+msgstr "Arquivo JSON do Sutil Chat inválido."
+
+#: includes/AdminPage.php:551
+msgid "Export & Import"
+msgstr "Exportar e Importar"
+
+#: includes/AdminPage.php:552
+msgid "Transfer appearance, message, and tracking settings between sites. Site-specific post IDs stay separate."
+msgstr "Transfira aparência, mensagem e rastreamento entre sites. Os IDs de páginas continuam específicos de cada site."
+
+#: includes/AdminPage.php:555
+msgid "Export JSON"
+msgstr "Exportar JSON"
+
+#: includes/AdminPage.php:558
+msgid "Import JSON"
+msgstr "Importar JSON"
+
+#: includes/AdminPage.php:578
+msgid "Live preview"
+msgstr "Prévia ao vivo"
+
+#: includes/AdminPage.php:582
+msgid "Preview viewport"
+msgstr "Tamanho da prévia"
+
+#: includes/AdminPage.php:584
+msgid "Desktop"
+msgstr "Desktop"
+
+#: includes/AdminPage.php:587
+msgid "Mobile"
+msgstr "Mobile"
+
+#: includes/AdminPage.php:598
+msgid "Button is currently disabled."
+msgstr "O botão está desativado no momento."
+
+#: includes/AdminPage.php:599
+msgid "Enter a WhatsApp number to show on site."
+msgstr "Informe um número de WhatsApp para exibir no site."
+
+#: includes/AdminPage.php:600
+msgid "Hidden on this viewport."
+msgstr "Oculto nesta largura de tela."
+
+#. translators: %s: button label text.
+#: includes/ButtonRenderer.php:154
+#, php-format
+msgid "%s — WhatsApp"
+msgstr "%s — WhatsApp"
+
+#: includes/ButtonRenderer.php:157
+msgid "Chat on WhatsApp"
+msgstr "Conversar no WhatsApp"

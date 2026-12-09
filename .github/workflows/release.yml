@@ -55,7 +55,7 @@ jobs:
         run: |
           git archive --format=zip --prefix=sutil-chat/ HEAD -o sutil-chat.zip
           unzip -l sutil-chat.zip
-          ! unzip -l sutil-chat.zip | grep -qE 'sutil-chat/(\.github|\.wordpress-org|docs|tests)/'
+          ! unzip -l sutil-chat.zip | grep -qE 'sutil-chat/(\.github|\.wordpress-org|docs|languages|tests)/'
 
       - name: Publish GitHub Release
         env:
